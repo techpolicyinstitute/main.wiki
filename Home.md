@@ -46,17 +46,10 @@
 [economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
 [fiscly usf historical data 1.1.19](https://fiscly.com/Main_Page)<br>
 [total home panel internet traffic data 1.1.19](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
+[co-invention for the masses 7.19.18](https://techpolicyinstitute.org/2018/07/19/cloud-computing-co-invention-for-the-masses/)
+
 #### Competition in the Attention Economy
 [attention economy essay 2.5.20](https://techpolicyinstitute.org/2020/02/05/competition-analysis-in-the-attention-economy-its-about-time/)
-
-#### Restoring Internet Freedom
-[rif comment filed 4.20.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
-[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
-[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
-
-#### Rural Broadband
-[rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
-[rural broadband subsidies 1.22.18](https://techpolicyinstitute.org/2018/01/22/rural-broadband-subsidies-the-gift-that-keeps-on-giving/)
 
 #### Data Privacy
 [analysis of the uk digital competition report 5.30.19](https://techpolicyinstitute.org/wp-content/uploads/2019/05/Lenard_The-UKs-Digital-Competition-Report.pdf)<br>
@@ -84,15 +77,21 @@
 [latency paper event 10.19.17](https://techpolicyinstitute.org/events/understanding-demand-for-broadband-willingness-to-pay-for-bandwidth-and-latency/)<br>
 [latency paper 8.16.17](https://techpolicyinstitute.org/policy_paper/distinguishing-bandwidth-and-latency-in-households-willingness-to-pay-for-broadband-internet-speed/)
 
-#### Cloud Computing
-[co-invention for the masses 7.19.18](https://techpolicyinstitute.org/2018/07/19/cloud-computing-co-invention-for-the-masses/)
+#### Restoring Internet Freedom
+[rif comment filed 4.20.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
+[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
+[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
+
+#### Rural Broadband
+[rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
+[rural broadband subsidies 1.22.18](https://techpolicyinstitute.org/2018/01/22/rural-broadband-subsidies-the-gift-that-keeps-on-giving/)
+
+#### Chevron Deference
+[be careful what you wish for 8.13.18](https://techpolicyinstitute.org/2018/08/13/getting-rid-of-chevron-be-careful-what-you-wish-for/)
 
 #### eSports
 [esports as content hero 3.20.20](https://techpolicyinstitute.org/2020/03/20/esports-the-content-hero-we-all-need-right-now/)<br>
 [esports winning content wars 5.20.19](https://techpolicyinstitute.org/2019/05/20/are-esports-winning-the-content-war/)
-
-#### Chevron Deference
-[be careful what you wish for 8.13.18](https://techpolicyinstitute.org/2018/08/13/getting-rid-of-chevron-be-careful-what-you-wish-for/)
 
 #### Media and Content
 [netflix and amazon content wars 4.3.19](https://techpolicyinstitute.org/2019/04/03/a-future-without-netflix-amazon/)<br>
@@ -128,7 +127,7 @@
 [privacy conference national press club 1.16.19](https://techpolicyinstitute.org/events/privacy-what-is-the-way-forward/)<br>
 [platform economy antitrust conference 1.15.18](https://techpolicyinstitute.org/events/is-the-platform-economy-forcing-us-to-reconsider-antitrust-enforcement/)<br>
 
-#### Productivity
+#### Productivity and Digital Goods
 [gdp, productivity, free digital goods conference 1.12.18](https://techpolicyinstitute.org/events/quantifying-the-digital-revolution/)<br>
 #### Blockchain and Crypto
 [blockchain event summary 3.19.19](https://techpolicyinstitute.org/2019/03/19/blockchains-and-cryptocurrencies-privacy-regulatory-certainty-and-innovation/)<br>
@@ -249,7 +248,7 @@
 
 #### The Real View Podcast
 [apple podcasts](https://podcasts.apple.com/podcast/id1488972009)<br>
-[soundcloud app](https://soundcloud.com/the-real-view-from-tpi)
+[soundcloud app](https://soundcloud.com/the-real-view-from-tpi)<br>
 [jennifer huddleston 5.8.20](https://podcasts.apple.com/us/podcast/episode-10-jennifer-huddleston-on-5g-truthers-technopanics/id1488972009?i=1000474012889)<br>
 [ashley baker 4.24.20](https://podcasts.apple.com/us/podcast/episode-9-ashley-baker-on-google-v-oracle-taylor-swifts/id1488972009?i=1000472567551)<br>
 [lindsay poss 4.10.20](https://podcasts.apple.com/us/podcast/episode-8-pyramid-schemes-multi-level-marketing-lindsay/id1488972009?i=1000471114496)<br>
