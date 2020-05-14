@@ -58,7 +58,7 @@
 [rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
 [rural broadband subsidies 1.22.18](https://techpolicyinstitute.org/2018/01/22/rural-broadband-subsidies-the-gift-that-keeps-on-giving/)
 
-#### Privacy Legislation
+#### Data Privacy
 [analysis of the uk digital competition report 5.30.19](https://techpolicyinstitute.org/wp-content/uploads/2019/05/Lenard_The-UKs-Digital-Competition-Report.pdf)<br>
 [house and senate hearings 2.28.19](https://techpolicyinstitute.org/2019/02/28/five-takeaways-from-the-house-and-senate-privacy-hearings/)<br>
 [law360 oped on eu and ca 2.4.19](https://techpolicyinstitute.org/wp-content/uploads/2019/02/On-Privacy.pdf)<br>
