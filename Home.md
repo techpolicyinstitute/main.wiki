@@ -1,11 +1,22 @@
 [tpi main page](https://www.techpolicyinstitute.org/)<br>
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
+#### Aspen Forum
+[aspen forum 2020](https://www.tpiaspenforum.tech/)<br>
+[aspen forum 2019](https://techpolicyinstitute.org/wp-content/uploads/2019/08/Aspen-Draft-Agenda-2019.pdf)<br>
+[aspen forum 2018](https://techpolicyinstitute.org/events/aspen-forum-2018/)<br>
+[aspen forum 2017](https://techpolicyinstitute.org/events/aspen-forum-2017/)<br>
+
 #### Coronavirus  
 [economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
 [coronavirus and privacy virtual panel 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)<br>
 [social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)<br>
-[social distancing nber paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
+[social distancing paper by catherine tucker 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
+
+#### Cloud Computing Projects
+[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
+[fiscly usf historical data 1.1.19](https://fiscly.com/Main_Page)
+[total home panel internet traffic data 1.1.19](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
 
 #### Streaming Piracy
 [streaming piracy paper 1.22.20](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
@@ -16,6 +27,14 @@
 [data portability virtual panel 5.21.20](https://techpolicyinstitute.org/events/data-portability-and-interoperability-for-tech-platforms-the-costs-and-benefits/)<br>
 [data portability paper 3.19.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
 [data portability paper summary 4.17.19](https://techpolicyinstitute.org/2020/04/17/static-ideas-of-competition-in-the-information-age-and-in-congress/)
+
+#### Techlash
+[techlash event 10.21.19](https://techpolicyinstitute.org/events/techlash-is-it-real-and-how-to-respond/)<br>
+[view from wall street with laura martin 3.5.19](https://techpolicyinstitute.org/events/a-chat-with-laura-martin-who-wins-the-battle-for-tech-media-and-telecom/)<br>
+[view from wall street with laura martin 3.20.18](https://techpolicyinstitute.org/events/the-future-of-media-an-epic-battle/)<br>
+[fb cambridge analytica discussion 1.16.18](https://techpolicyinstitute.org/events/facebook-and-cambridge-analytica-the-regulatory-and-policy-implications/)<br>
+[social media paper by hunt alcott 1.7.18](https://techpolicyinstitute.org/events/does-social-media-make-us-better-or-worse-off-evidence-from-the-2016-and-2018-elections/)<br>
+[radical markets with glen weyl 1.16.18](https://techpolicyinstitute.org/events/tpi-book-discussion-glen-weyl-and-his-new-book-radical-markets-uprooting-capitalism-and-democracy-for-a-just-society/)<br>
 
 #### Privacy Valuation
 [global privacy paper 2.5.20](https://techpolicyinstitute.org/wp-content/uploads/2020/02/Prince_Wallsten_How-Much-is-Privacy-Worth-Around-the-World-and-Across-Platforms.pdf)
@@ -46,7 +65,7 @@
 [law360 oped on eu and ca 2.4.19](https://techpolicyinstitute.org/wp-content/uploads/2019/02/On-Privacy.pdf)<br>
 [ftc hearings comment filed 12.20.19](https://techpolicyinstitute.org/wp-content/uploads/2018/12/Lenard_FTCCompConsumerProtection.pdf)<br>
 [ntia comment filed 10.24.18](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Lenard_Developing-the-Administrations-Approach-to-Consumer-Privacy.pdf)<br>
-[europe strikes again 7.20.18](https://techpolicyinstitute.org/2018/07/20/europe-strikes-again/)
+[europe strikes again 7.20.18](https://techpolicyinstitute.org/2018/07/20/europe-strikes-again/)<br>
 [ftc comment on informational injury filed 10.26.17](https://techpolicyinstitute.org/testimony_filing/comments-filed-with-the-federal-trade-commission-on-workshop-of-informational-injury/)
 
 #### Gig Economy
@@ -58,10 +77,12 @@
 #### Broadband Deployment
 [new normal in prioritization 3.23.20](https://techpolicyinstitute.org/2020/03/23/a-new-normal-for-broadband-prioritization/)<br>
 [oti broadband map critique 7.23.19](https://techpolicyinstitute.org/2019/07/23/otis-broadband-map-could-be-useful-if-they-understood-their-data/)<br>
+[broadband investment event 1.23.19](https://techpolicyinstitute.org/events/the-future-of-connectivity-where-is-broadband-investment-headed/)<br>
 [berkman center map critique 1.29.18](https://techpolicyinstitute.org/2018/01/29/berkman-center-report-neither-useful-for-policy-nor-generalizable-for-consumers/)
 
 #### Willingness-to-Pay for Latency
 [latency paper 10.19.18](https://techpolicyinstitute.org/wp-content/uploads/2017/10/Prince-Wallsten-Bandwidth-v-Latency-101918.pdf)<br>
+[latency paper event 10.19.17](https://techpolicyinstitute.org/events/understanding-demand-for-broadband-willingness-to-pay-for-bandwidth-and-latency/)<br>
 [latency paper 8.16.17](https://techpolicyinstitute.org/policy_paper/distinguishing-bandwidth-and-latency-in-households-willingness-to-pay-for-broadband-internet-speed/)
 
 #### Cloud Computing
@@ -98,10 +119,12 @@
 [puerto rico emergency funds 10.5.17](https://techpolicyinstitute.org/2017/10/05/breaking-down-the-advance-universal-service-funds-for-puerto-rico-and-the-virgin-islands/)
 
 #### Blockchain and Crypto
-[policy updates 3.19.19](https://techpolicyinstitute.org/2019/03/19/blockchains-and-cryptocurrencies-privacy-regulatory-certainty-and-innovation/)<br>
+[blockchain event summary 3.19.19](https://techpolicyinstitute.org/2019/03/19/blockchains-and-cryptocurrencies-privacy-regulatory-certainty-and-innovation/)<br>
+[blockchain event on the hill 3.15.19](https://techpolicyinstitute.org/events/blockchain-201-policy-questions-for-2019/)<br>
 [is blockchain hype? 4.6.18](https://techpolicyinstitute.org/wp-content/uploads/2018/04/Is-Blockchain-Hype-Revolutionary-or-Both_What-We-Need-to-Know.pdf)
 
 #### Evidence-Based Policy
+[evidence-based policy event 11.5.19](https://techpolicyinstitute.org/events/applying-behavioral-insights-to-tackle-agency-challenges-and-meet-evidence-act-goals/)<br>
 [essay in science magazine 5.9.19](https://science.sciencemag.org/cgi/doi/10.1126/science.aaw9446)<br>
 [epa and honest act 10.5.18](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Assessment-of-the-Honest-and-Open-New-EPA-Science-Treatment-Act-of-2017.pdf)<br>
 [regulatory innovation 8.23.17](https://techpolicyinstitute.org/policy_paper/understanding-regulatory-innovation-the-political-economy-of-removing-old-regulations-before-adding-new-ones/)
@@ -136,6 +159,7 @@
 [tmo-sprint testimony 3.12.19](https://techpolicyinstitute.org/wp-content/uploads/2019/03/TMO-Sprint-Hearing-Testimony-of-Scott-Wallsten.pdf)<br>
 [special issue on antitrust and platform economy 6.12.19](https://link.springer.com/journal/11151/54/4)<br>
 [law360 column on att-time warner merger 3.7.18](https://techpolicyinstitute.org/wp-content/uploads/2018/03/law360.pdf.pdf)<br>
+[att time-warner merger event 1.19.18](https://techpolicyinstitute.org/events/the-att-time-warner-decision-what-it-means-for-technology-and-media-mergers/)<br>
 [realclearpolicy column on att-time warner merger 11.22.17](http://www.realclearpolicy.com/articles/2017/11/22/what_the_att-time_warner_suit_says_about_antitrust.html)
 
 #### Competition in App Economy
@@ -145,6 +169,7 @@
 #### Music Licensing
 [ascap bmi filing 8.9.19](https://techpolicyinstitute.org/wp-content/uploads/2019/08/Lenard_White_Comments-on-the-ASCAP-and-BMI-Consent-Decrees.pdf)<br>
 [law360 column 4.2.18](https://techpolicyinstitute.org/commentary/music-licensing-reform-is-singing-the-same-old-song/)
+[music licensing event on the hill 3.20.18](https://techpolicyinstitute.org/events/music-licensing-proposals-for-reform/)<br>
 
 #### Digital Service Tax
 [french tax 12.10.19](https://techpolicyinstitute.org/2019/12/10/wine-cheese-digital-services-and-unicorns/)
@@ -161,8 +186,11 @@
 
 #### Policy at the FTC
 [chat with ftc commissioners 2.5.20](https://techpolicyinstitute.org/events/a-chat-with-the-ftc-commissioners/)<br>
+[privacy conference national press club 1.16.19](https://techpolicyinstitute.org/events/privacy-what-is-the-way-forward/)<br>
+[platform economy antitrust conference 1.15.18](https://techpolicyinstitute.org/events/is-the-platform-economy-forcing-us-to-reconsider-antitrust-enforcement/)<br>
 
-#### Policy at
+#### Productivity
+[gdp, productivity, free digital goods conference 1.12.18](https://techpolicyinstitute.org/events/quantifying-the-digital-revolution/)<br>
 
 #### Mexico
 [mexico state-run 5G network 2.22.18](http://thehill.com/opinion/technology/374742-hey-we-might-need-that-wall-to-stop-mexicos-state-run-5g-network)
@@ -236,5 +264,6 @@
 [happy birthday internet! and kylie jenner 11.20.19](https://podcasts.apple.com/us/podcast/episode-2-memes-and-emojis/id1488972009?i=1000459352685)<br>
 
 #### TPI Happy Hours
-[district winery 2.](https://techpolicyinstitute.org/events/drink-and-think-a-tpi-happy-hour/)<br>
+[district winery 2.12.20](https://techpolicyinstitute.org/events/lets-connect-a-tpi-happy-hour/)<br>
+[artechouse 11.14.19](https://techpolicyinstitute.org/events/drink-and-think-a-tpi-happy-hour/)<br>
  
