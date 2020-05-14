@@ -1,26 +1,17 @@
 [tpi main page](https://www.techpolicyinstitute.org/)<br>
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
-#### Coronavirus and Broadband
-[social distancing paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
+#### Coronavirus and Real-Time Indicators Dashboard
+[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)
 
 #### Coronavirus and Privacy
-[coronavirus and privacy virtual debate 4.7.2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
+[coronavirus and privacy debate 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
 
 #### Coronavirus and State Policy
 [social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)
 
-#### Coronavirus and Real-Time Indicators Dashboard
-[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)
-
-#### Restoring Internet Freedom
-[rif comment filed 4.20.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
-[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
-[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
-
-#### Rural Broadband
-[rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
-[rural broadband subsidies 1.22.18](https://techpolicyinstitute.org/2018/01/22/rural-broadband-subsidies-the-gift-that-keeps-on-giving/)
+#### Coronavirus and Broadband
+[social distancing paper presentation 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
 
 #### Streaming Piracy
 [streaming piracy paper 1.22.20](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
@@ -55,6 +46,14 @@
 #### Competition in the Attention Economy
 [attention economy essay 2.5.20](https://techpolicyinstitute.org/2020/02/05/competition-analysis-in-the-attention-economy-its-about-time/)
 
+#### Restoring Internet Freedom
+[rif comment filed 4.20.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
+[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
+[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
+
+#### Rural Broadband
+[rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
+[rural broadband subsidies 1.22.18](https://techpolicyinstitute.org/2018/01/22/rural-broadband-subsidies-the-gift-that-keeps-on-giving/)
 
 #### Gig Economy
 [competition between uber and taxis 6.1.17](https://techpolicyinstitute.org/policy_paper/the-competitive-effects-of-the-sharing-economy-how-is-uber-changing-taxis/)
@@ -77,16 +76,6 @@
 #### eSports
 [esports as content hero 3.20.20](https://techpolicyinstitute.org/2020/03/20/esports-the-content-hero-we-all-need-right-now/)<br>
 [esports winning content wars 5.20.19](https://techpolicyinstitute.org/2019/05/20/are-esports-winning-the-content-war/)
-
-#### Research Roundup
-[counterfeits, coronavirus 4.29.20](https://techpolicyinstitute.org/2020/04/29/research-roundup-for-april-2020/)<br>
-[fake news, robots, bitcoin 3.3.20](https://techpolicyinstitute.org/2020/03/03/research-roundup-for-february-2020/)<br>
-[automated vehicles, robots, piracy 1.9.19](https://techpolicyinstitute.org/2019/01/09/what-comes-after-emergence-research-roundup-december-2018/)<br>
-[automation, gdpr, iot, drones 12.6.18](https://techpolicyinstitute.org/2018/12/06/technology-and-innovation-in-daily-life-research-roundup-november-2018/)<br>
-[ai, blockchain, privacy 11.6.18](https://techpolicyinstitute.org/2018/11/06/leveraging-technologies-mitigating-risks-research-roundup-october-2018/)<br>
-[bitcoin, iot, robots, privacy 10.9.18](https://techpolicyinstitute.org/2018/10/09/bitcoin-the-internet-of-things-privacy-robots-and-more-research-roundup-september-2018/)<br>
-[5G, infrastructure challenges 9.6.18](https://techpolicyinstitute.org/2018/09/06/5g-infrastructure-challenges-and-opportunities-research-roundup-august-2018/)<br>
-[blockchain, politics and promises 8.2.18](https://techpolicyinstitute.org/2018/08/02/the-promise-politics-and-potential-of-blockchain-technologies-research-roundup-july-2018/)
 
 #### Chevron Deference
 [be careful what you wish for 8.13.18](https://techpolicyinstitute.org/2018/08/13/getting-rid-of-chevron-be-careful-what-you-wish-for/)
@@ -128,6 +117,16 @@
 #### China and Huawei
 [huawei ban costs and benefits 4.15.19](https://techpolicyinstitute.org/2019/04/15/costs-and-benefits-of-banning-huawei/)
 
+#### Research Roundup
+[counterfeits, coronavirus 4.29.20](https://techpolicyinstitute.org/2020/04/29/research-roundup-for-april-2020/)<br>
+[fake news, robots, bitcoin 3.3.20](https://techpolicyinstitute.org/2020/03/03/research-roundup-for-february-2020/)<br>
+[automated vehicles, robots, piracy 1.9.19](https://techpolicyinstitute.org/2019/01/09/what-comes-after-emergence-research-roundup-december-2018/)<br>
+[automation, gdpr, iot, drones 12.6.18](https://techpolicyinstitute.org/2018/12/06/technology-and-innovation-in-daily-life-research-roundup-november-2018/)<br>
+[ai, blockchain, privacy 11.6.18](https://techpolicyinstitute.org/2018/11/06/leveraging-technologies-mitigating-risks-research-roundup-october-2018/)<br>
+[bitcoin, iot, robots, privacy 10.9.18](https://techpolicyinstitute.org/2018/10/09/bitcoin-the-internet-of-things-privacy-robots-and-more-research-roundup-september-2018/)<br>
+[5G, infrastructure challenges 9.6.18](https://techpolicyinstitute.org/2018/09/06/5g-infrastructure-challenges-and-opportunities-research-roundup-august-2018/)<br>
+[blockchain, politics and promises 8.2.18](https://techpolicyinstitute.org/2018/08/02/the-promise-politics-and-potential-of-blockchain-technologies-research-roundup-july-2018/)
+
 #### AEA Notes
 [aea/assa 2020 1.16.20](https://techpolicyinstitute.org/2020/01/16/the-2020-annual-economics-meetings-tacos-gdpr-machine-learning-and-new-ways-to-randomize/)<br>
 [aea/assa 2019 1.8.19](https://techpolicyinstitute.org/2019/01/08/what-do-ten-thousand-economists-talk-about/)<br>
@@ -151,7 +150,7 @@
 [ascap bmi filing 8.9.19](https://techpolicyinstitute.org/wp-content/uploads/2019/08/Lenard_White_Comments-on-the-ASCAP-and-BMI-Consent-Decrees.pdf)<br>
 [law360 column 4.2.18](https://techpolicyinstitute.org/commentary/music-licensing-reform-is-singing-the-same-old-song/)
 
-#### Digital Service Taxes
+#### Digital Service Tax
 [french tax 12.10.19](https://techpolicyinstitute.org/2019/12/10/wine-cheese-digital-services-and-unicorns/)
 
 #### Digital Divide
@@ -173,14 +172,13 @@
 [realclearpolicy oped on bulk comments 9.14.17](http://www.realclearpolicy.com/articles/2017/09/14/the_fcc_should_embrace_artificial_intelligence_110355.html)<br>
 [realclearpolicy oped on bots 7.7.17](http://www.realclearpolicy.com/articles/2017/07/07/bots_go_to_washington_110290.html)
 
-#### Twitter Sentiment Analysis
-[do trump tweets predict popularity? 4.17.18](https://techpolicyinstitute.org/2018/04/17/do-likes-of-trumps-tweets-predict-his-popularity/)
+#### Twitter Analysis
+[do trump tweets predict popularity? 4.17.18](https://techpolicyinstitute.org/2018/04/17/do-likes-of-trumps-tweets-predict-his-popularity/)<br> 
 
 #### Two Think Minimum Podcast
 [apple podcasts](https://podcasts.apple.com/ca/podcast/two-think-minimum/id1355777661)<br>
 [soundcloud app](https://soundcloud.com/two-think-minimum)<br>
-[yasheng huang 5.12.20]
-(https://podcasts.apple.com/ca/podcast/yasheng-huang-on-contact-tracing-tech-adoption-in-america/id1355777661?i=1000474389342)<br>
+[yasheng huang 5.12.20](https://podcasts.apple.com/ca/podcast/yasheng-huang-on-contact-tracing-tech-adoption-in-america/id1355777661?i=1000474389342)<br>
 [kip viscusi 4.28.20](https://podcasts.apple.com/ca/podcast/kip-viscusi-on-value-statistical-life-coronavirus/id1355777661?i=1000472933277)<br>
 [cat zakrewski 4.21.20](https://podcasts.apple.com/ca/podcast/privacy-pandemics-washington-posts-cat-zakrzewski/id1355777661?i=1000472227383)<br>
 [seth stephens-davidowitz 4.17.20](https://podcasts.apple.com/ca/podcast/seth-stephens-davidowitz-on-google-trends-and-coronavirus/id1355777661?i=1000471814423)<br>
