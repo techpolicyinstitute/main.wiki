@@ -1,21 +1,17 @@
 [tpi main page](https://www.techpolicyinstitute.org/)<br>
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
-#### Coronavirus and Privacy
-[coronavirus and privacy virtual debate 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
-
-#### Coronavirus and Broadband Deployment
+#### Coronavirus 
 [catherine tucker social distancing paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
-
-#### Coronavirus and Economic Indicators
-[dashboard ]()
+[coronavirus and privacy virtual debate 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)<br> 
+[economic indicators dashboard ]()
 
 #### RIF
-[RIF comment filed 4.20.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
-[economics in Mozilla v. FCC 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)
+[rif comment filed 4.20.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
+[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)
 
 #### RDOF
-[RDOF comment filed 4.10.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)
+[rdof comment filed 4.10.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)
 
 #### Streaming Piracy
 [streaming piracy paper 1.22.20](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
@@ -71,7 +67,7 @@
 [ntia comment filed 1.22.19](https://techpolicyinstitute.org/wp-content/uploads/2019/01/Lenard_White_NTIASpeactrumStrategy.pdf)
 
 #### Universal Service Fund
-[USF budget comment filed 7.29.19](https://techpolicyinstitute.org/wp-content/uploads/2019/07/Oh_Wallsten_USF072919.pdf)
+[usf budget comment filed 7.29.19](https://techpolicyinstitute.org/wp-content/uploads/2019/07/Oh_Wallsten_USF072919.pdf)
 
 #### Blockchain and Crypto
 [policy updates 3.19.19](https://techpolicyinstitute.org/2019/03/19/blockchains-and-cryptocurrencies-privacy-regulatory-certainty-and-innovation/)
