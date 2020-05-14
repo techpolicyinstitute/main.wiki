@@ -2,9 +2,9 @@
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
 #### Coronavirus  
-[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)
-[coronavirus and privacy virtual panel 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
-[social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)
+[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
+[coronavirus and privacy virtual panel 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)<br>
+[social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)<br>
 [social distancing nber paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
 
 #### Streaming Piracy
