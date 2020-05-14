@@ -11,12 +11,7 @@
 [economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
 [coronavirus and privacy virtual panel 4.7.20](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)<br>
 [social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)<br>
-[social distancing paper by catherine tucker 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
-
-#### Cloud Computing Projects
-[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
-[fiscly usf historical data 1.1.19](https://fiscly.com/Main_Page)
-[total home panel internet traffic data 1.1.19](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
+[social distancing virtual paper talk by catherine tucker 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
 
 #### Streaming Piracy
 [streaming piracy paper 1.22.20](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
@@ -47,6 +42,10 @@
 [robust standard errors 12.10.19](https://techpolicyinstitute.org/2019/12/10/econometrics-in-the-cloud-robust-standard-errors-in-bigquery-ml/)<br>
 [extending machine learning 11.6.19](https://techpolicyinstitute.org/2019/11/06/econometrics-in-the-cloud-extending-google-bigquery-ml/)
 
+#### Cloud Projects
+[economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)<br>
+[fiscly usf historical data 1.1.19](https://fiscly.com/Main_Page)<br>
+[total home panel internet traffic data 1.1.19](https://techpolicyinstitute.org/wp-content/uploads/2020/01/Oh_Wallsten_Lovin_Streaming-Video-Piracy.pdf)<br>
 #### Competition in the Attention Economy
 [attention economy essay 2.5.20](https://techpolicyinstitute.org/2020/02/05/competition-analysis-in-the-attention-economy-its-about-time/)
 
@@ -118,6 +117,19 @@
 [lifeline reforms 11.15.17](https://techpolicyinstitute.org/2017/11/15/proposed-lifeline-reforms-a-mixed-bag-still-ignore-real-issues/)<br>
 [puerto rico emergency funds 10.5.17](https://techpolicyinstitute.org/2017/10/05/breaking-down-the-advance-universal-service-funds-for-puerto-rico-and-the-virgin-islands/)
 
+#### Economics at the FCC
+[further thoughts 2.5.18](https://techpolicyinstitute.org/2018/02/05/further-thoughts-on-economics-at-the-fcc/)<br>
+[independence and relevance 1.15.18](https://techpolicyinstitute.org/2018/01/15/fccs-office-of-economics-and-analytics-the-remaining-need-to-ensure-independence-and-relevance/)<br>
+[kudos to working group 1.11.18](https://techpolicyinstitute.org/2018/01/11/kudos-to-the-fcc-office-of-economics-and-analytics-working-group/)<br>
+[will economics office help 9.18.17](https://techpolicyinstitute.org/2017/09/18/bolstering-economics-at-the-fcc-will-a-separate-office-help/)
+
+#### Policy at the FTC
+[chat with ftc commissioners 2.5.20](https://techpolicyinstitute.org/events/a-chat-with-the-ftc-commissioners/)<br>
+[privacy conference national press club 1.16.19](https://techpolicyinstitute.org/events/privacy-what-is-the-way-forward/)<br>
+[platform economy antitrust conference 1.15.18](https://techpolicyinstitute.org/events/is-the-platform-economy-forcing-us-to-reconsider-antitrust-enforcement/)<br>
+
+#### Productivity
+[gdp, productivity, free digital goods conference 1.12.18](https://techpolicyinstitute.org/events/quantifying-the-digital-revolution/)<br>
 #### Blockchain and Crypto
 [blockchain event summary 3.19.19](https://techpolicyinstitute.org/2019/03/19/blockchains-and-cryptocurrencies-privacy-regulatory-certainty-and-innovation/)<br>
 [blockchain event on the hill 3.15.19](https://techpolicyinstitute.org/events/blockchain-201-policy-questions-for-2019/)<br>
@@ -128,10 +140,6 @@
 [essay in science magazine 5.9.19](https://science.sciencemag.org/cgi/doi/10.1126/science.aaw9446)<br>
 [epa and honest act 10.5.18](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Assessment-of-the-Honest-and-Open-New-EPA-Science-Treatment-Act-of-2017.pdf)<br>
 [regulatory innovation 8.23.17](https://techpolicyinstitute.org/policy_paper/understanding-regulatory-innovation-the-political-economy-of-removing-old-regulations-before-adding-new-ones/)
-
-#### Newspaper Economics
-[antitrust exemption 4.3.18](https://techpolicyinstitute.org/2018/04/03/newspapers-need-new-business-models-not-permission-to-collude/)<br>
-[realclearpolicy oped on antitrust immunity 8.7.17](http://www.realclearpolicy.com/articles/2017/08/07/newspapers_dont_need_anti-trust_immunity_110323.html)
 
 #### China and Huawei
 [huawei ban costs and benefits 4.15.19](https://techpolicyinstitute.org/2019/04/15/costs-and-benefits-of-banning-huawei/)
@@ -171,26 +179,16 @@
 [law360 column 4.2.18](https://techpolicyinstitute.org/commentary/music-licensing-reform-is-singing-the-same-old-song/)
 [music licensing event on the hill 3.20.18](https://techpolicyinstitute.org/events/music-licensing-proposals-for-reform/)<br>
 
-#### Digital Service Tax
-[french tax 12.10.19](https://techpolicyinstitute.org/2019/12/10/wine-cheese-digital-services-and-unicorns/)
+#### Newspaper Economics
+[antitrust exemption 4.3.18](https://techpolicyinstitute.org/2018/04/03/newspapers-need-new-business-models-not-permission-to-collude/)<br>
+[realclearpolicy oped on antitrust immunity 8.7.17](http://www.realclearpolicy.com/articles/2017/08/07/newspapers_dont_need_anti-trust_immunity_110323.html)
 
 #### Digital Divide
 [digital skills training 8.6.19](https://techpolicyinstitute.org/wp-content/uploads/2019/08/Horrigan_Reaching-the-Unconnected.pdf)<br>
 [home internet access 9.24.18](https://techpolicyinstitute.org/2018/09/24/home-internet-access-for-low-income-household-helps-people-manage-time-money-and-family-schedules/)
 
-#### Economics at the FCC
-[further thoughts 2.5.18](https://techpolicyinstitute.org/2018/02/05/further-thoughts-on-economics-at-the-fcc/)<br>
-[independence and relevance 1.15.18](https://techpolicyinstitute.org/2018/01/15/fccs-office-of-economics-and-analytics-the-remaining-need-to-ensure-independence-and-relevance/)<br>
-[kudos to working group 1.11.18](https://techpolicyinstitute.org/2018/01/11/kudos-to-the-fcc-office-of-economics-and-analytics-working-group/)<br>
-[will economics office help 9.18.17](https://techpolicyinstitute.org/2017/09/18/bolstering-economics-at-the-fcc-will-a-separate-office-help/)
-
-#### Policy at the FTC
-[chat with ftc commissioners 2.5.20](https://techpolicyinstitute.org/events/a-chat-with-the-ftc-commissioners/)<br>
-[privacy conference national press club 1.16.19](https://techpolicyinstitute.org/events/privacy-what-is-the-way-forward/)<br>
-[platform economy antitrust conference 1.15.18](https://techpolicyinstitute.org/events/is-the-platform-economy-forcing-us-to-reconsider-antitrust-enforcement/)<br>
-
-#### Productivity
-[gdp, productivity, free digital goods conference 1.12.18](https://techpolicyinstitute.org/events/quantifying-the-digital-revolution/)<br>
+#### Digital Service Tax
+[french tax 12.10.19](https://techpolicyinstitute.org/2019/12/10/wine-cheese-digital-services-and-unicorns/)
 
 #### Mexico
 [mexico state-run 5G network 2.22.18](http://thehill.com/opinion/technology/374742-hey-we-might-need-that-wall-to-stop-mexicos-state-run-5g-network)
