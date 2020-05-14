@@ -2,16 +2,15 @@
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
 #### Events
-[data portability, May 21, 2020](https://techpolicyinstitute.org/events/data-portability-and-interoperability-for-tech-platforms-the-costs-and-benefits/)<br>
-[catherine tucker social distancing paper, April 16, 2020](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)<br>
-[coronavirus and privacy debate, April 7, 2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
+[data portability 5.21.20](https://techpolicyinstitute.org/events/data-portability-and-interoperability-for-tech-platforms-the-costs-and-benefits/)<br>
+[catherine tucker social distancing paper 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)<br>
+[coronavirus and privacy debate 4.7.2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
 
 #### RIF
-[RIF comments filed, 
-April 20, 2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
+[RIF comments filed 4.20.2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
 
 #### RDOF
-[RDOF comments filed, April 10, 2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)
+[RDOF comments filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)
 
 #### Streaming Piracy
 
