@@ -1,19 +1,22 @@
 [tpi main page](https://www.techpolicyinstitute.org/)<br>
 [tpi aspen forum](https://www.tpiaspenforum.tech/)
 
-#### Coronavirus and Broadband Deployment
-[catherine tucker social distancing paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
+#### Coronavirus and Broadband
+[social distancing paper talk 4.16.20](https://techpolicyinstitute.org/events/social-distancing-internet-access-and-inequality-during-global-pandemic/)
 
 #### Coronavirus and Privacy
 [coronavirus and privacy virtual debate 4.7.2020](https://techpolicyinstitute.org/events/how-coronavirus-will-affect-washingtons-privacy-policy-debate/)
+
+#### Coronavirus and State Policy
+[social distancing econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)
 
 #### Coronavirus and Real-Time Indicators Dashboard
 [economic indicator dashboard 2.1.20](https://www.tpieconomics.com/coronavirus-economic-impact-dashboard/)
 
 #### Restoring Internet Freedom
 [rif comment filed 4.20.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
-[economics in Mozilla v. FCC 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
-[amicus brief in Mozilla v. FCC 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
+[economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
+[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
 
 #### Rural Broadband
 [rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
@@ -52,6 +55,13 @@
 #### Competition in the Attention Economy
 [attention economy essay 2.5.20](https://techpolicyinstitute.org/2020/02/05/competition-analysis-in-the-attention-economy-its-about-time/)
 
+
+#### Gig Economy
+[competition between uber and taxis 6.1.17](https://techpolicyinstitute.org/policy_paper/the-competitive-effects-of-the-sharing-economy-how-is-uber-changing-taxis/)
+
+#### Economics of Artificial Intelligence
+[ai conference 2.22.18](https://techpolicyinstitute.org/events/terminator-or-the-jetsons-the-economics-and-policy-implications-of-artificial-intelligence/)
+
 #### Broadband Deployment
 [new normal in prioritization 3.23.20](https://techpolicyinstitute.org/2020/03/23/a-new-normal-for-broadband-prioritization/)<br>
 [oti broadband map critique 7.23.19](https://techpolicyinstitute.org/2019/07/23/otis-broadband-map-could-be-useful-if-they-understood-their-data/)<br>
@@ -77,9 +87,6 @@
 [bitcoin, iot, robots, privacy 10.9.18](https://techpolicyinstitute.org/2018/10/09/bitcoin-the-internet-of-things-privacy-robots-and-more-research-roundup-september-2018/)<br>
 [5G, infrastructure challenges 9.6.18](https://techpolicyinstitute.org/2018/09/06/5g-infrastructure-challenges-and-opportunities-research-roundup-august-2018/)<br>
 [blockchain, politics and promises 8.2.18](https://techpolicyinstitute.org/2018/08/02/the-promise-politics-and-potential-of-blockchain-technologies-research-roundup-july-2018/)
-
-#### Social Distancing
-[state-level econometrics 4.10.20](https://techpolicyinstitute.org/2020/04/10/does-social-distancing-save-lives/)
 
 #### Chevron Deference
 [be careful what you wish for 8.13.18](https://techpolicyinstitute.org/2018/08/13/getting-rid-of-chevron-be-careful-what-you-wish-for/)
@@ -170,7 +177,62 @@
 [do trump tweets predict popularity? 4.17.18](https://techpolicyinstitute.org/2018/04/17/do-likes-of-trumps-tweets-predict-his-popularity/)
 
 #### Two Think Minimum Podcast
+[apple podcasts](https://podcasts.apple.com/ca/podcast/two-think-minimum/id1355777661)<br>
+[soundcloud app](https://soundcloud.com/two-think-minimum)<br>
+[yasheng huang 5.12.20]
+(https://podcasts.apple.com/ca/podcast/yasheng-huang-on-contact-tracing-tech-adoption-in-america/id1355777661?i=1000474389342)<br>
+[kip viscusi 4.28.20](https://podcasts.apple.com/ca/podcast/kip-viscusi-on-value-statistical-life-coronavirus/id1355777661?i=1000472933277)<br>
+[cat zakrewski 4.21.20](https://podcasts.apple.com/ca/podcast/privacy-pandemics-washington-posts-cat-zakrzewski/id1355777661?i=1000472227383)<br>
+[seth stephens-davidowitz 4.17.20](https://podcasts.apple.com/ca/podcast/seth-stephens-davidowitz-on-google-trends-and-coronavirus/id1355777661?i=1000471814423)<br>
+[ina fried 4.7.20](https://podcasts.apple.com/ca/podcast/ina-fried-on-tech-and-coronavirus-and-how-life-is-changing/id1355777661?i=1000470793926)<br>
+[rob pegoraro 3.26.20](https://podcasts.apple.com/ca/podcast/rob-pegoraro-on-tech-and-the-coronavirus/id1355777661?i=1000469626292)<br>
+[blair levin 3.24.20](https://podcasts.apple.com/ca/podcast/looking-back-on-ten-years-national-broadband-plan-blair/id1355777661?i=1000469363791)<br>
+[kelcee griffis 3.10.20](https://podcasts.apple.com/ca/podcast/kelcee-griffis-of-law360-on-spectrum-institutions/id1355777661?i=1000468012021)<br>
+[bruce mehlman 2.27.20](https://podcasts.apple.com/ca/podcast/bruce-mehlman-on-2020s-tech-policy-knowns-and-unknowns/id1355777661?i=1000466889901)<br>
+[ambassador grace koh 2.10.20](https://podcasts.apple.com/ca/podcast/ambassador-grace-koh-on-wrc-19-and-spectrum-for-5g/id1355777661?i=1000465198945)<br>
+[brent skorup, eli dourado 1.13.20](https://podcasts.apple.com/ca/podcast/brent-skorup-eli-dourado-on-airspace-auctions-supersonic/id1355777661?i=1000462390122)<br>
+[jonathan make 12.30.19](https://podcasts.apple.com/ca/podcast/brent-skorup-eli-dourado-on-airspace-auctions-supersonic/id1355777661?i=1000462390122)<br>
+[doug smith, valerie green 12.16.19](https://podcasts.apple.com/ca/podcast/ligado-networks-president-ceo-doug-smith-chief-legal/id1355777661?i=1000459785107)<br>
+[bryan tramont 12.9.19](https://podcasts.apple.com/ca/podcast/bryan-tramont-wilkinson-barker-knauer-on-c-band-future/id1355777661?i=1000459130749)<br>
+[judith mariscal 11.25.19](https://podcasts.apple.com/ca/podcast/telecom-and-spectrum-in-mexico-with-judith-mariscal/id1355777661?i=1000457838593)<br>
+[catherine tucker 11.12.19](https://podcasts.apple.com/ca/podcast/mit-sloan-professor-catherine-tucker-on-privacy-antitrust/id1355777661?i=1000456620074)<br>
+[cathryn ross 10.28.19](https://podcasts.apple.com/ca/podcast/bt-director-regulatory-affairs-cathryn-ross-on-economics/id1355777661?i=1000455283375)<br>
+[dimitri sirota 10.9.19](https://podcasts.apple.com/ca/podcast/bigid-ceo-dimitri-sirota-brings-fresh-ideas-to-privacy/id1355777661?i=1000452945266)<br>
+[tim muris, jon nuechterlein 10.7.19](https://podcasts.apple.com/ca/podcast/former-ftc-chair-timothy-muris-jonathan-nuechterlein/id1355777661?i=1000452659151)<br>
+[william kovacic 9.17.19](https://podcasts.apple.com/ca/podcast/former-ftc-chairman-william-kovacic-on-future-ftc-antitrust/id1355777661?i=1000450137103)<br>
+[brian sullivan, laura martin 9.4.19](https://podcasts.apple.com/ca/podcast/esports-with-brian-sullivan-and-laura-martin/id1355777661?i=1000448597375)<br>
+[randal picker 7.18.19](https://podcasts.apple.com/ca/podcast/big-tech-and-antitrust-a-discussion-with-randal-picker/id1355777661?i=1000444823020)<br>
+[c-band conundrum 6.5.19](https://podcasts.apple.com/ca/podcast/whats-the-answer-to-the-c-band-conundrum/id1355777661?i=1000440711272)<br>
+[huawei costs and benefits 5.20.19](https://podcasts.apple.com/ca/podcast/the-costs-and-benefits-of-banning-huawei/id1355777661?i=1000438898230)<br>
+[tyler cowen 5.6.19](https://podcasts.apple.com/ca/podcast/tyler-cowen-big-business-love-letter-to-american-anti/id1355777661?i=1000437349465)<br>
+[blockchains and crypto  on the hill 3.20.19](https://podcasts.apple.com/ca/podcast/blockchains-cryptocurrencies-privacy-regulatory-certainty/id1355777661?i=1000432525723)<br>
+[maureen ohlhausen, alan raul 3.1.19](https://podcasts.apple.com/ca/podcast/privacy-legislation-in-2019-maureen-ohlhausen-alan/id1355777661?i=1000430915904)<br>
+[mitch glazier, david israelite 10.30.18](https://podcasts.apple.com/ca/podcast/music-licensing-after-music-modernization-act-mitch/id1355777661?i=1000423265943)<br>
+[patrick warren 11.2.18](https://podcasts.apple.com/ca/podcast/how-russian-twitter-trolls-influence-society-elections/id1355777661?i=1000423078933)<br>
+[victoria graham 10.1.18](https://podcasts.apple.com/ca/podcast/victoria-graham-on-antitrust-corporate-crime-journalism/id1355777661?i=1000420872371)<br>
+[laura martin 10.27.18](https://podcasts.apple.com/ca/podcast/laura-martin-on-netflix-content-creation-creative-talent/id1355777661?i=1000416741532)<br>
+[ina fried 7.19.18](https://podcasts.apple.com/ca/podcast/ina-fried-axios-and-tech-journalism-today/id1355777661?i=1000416233852)<br>
+[jonathan make, david kaut 6.18.18](https://podcasts.apple.com/ca/podcast/fcc-new-telecom-media-landscape-conversation-jonathan/id1355777661?i=1000414074590)<br>
+[rob pegoraro 4.18.18](https://podcasts.apple.com/ca/podcast/tech-news-in-washington-d-c-with-rob-pegoraro/id1355777661?i=1000409192452)<br>
+[thomas hazlett 3.29.18](https://podcasts.apple.com/ca/podcast/political-spectrum-hazletts-haz-nots-thomas-hazlett/id1355777661?i=1000407789134)<br>
+[maja brkan 3.8.18](https://podcasts.apple.com/ca/podcast/do-algorithms-rule-world-data-privacy-gdpr-maja-brkan/id1355777661?i=1000405556935)<br>
+[emilio colombo 3.2.18](https://podcasts.apple.com/ca/podcast/using-ai-to-predict-changes-in-labor-markets-emilio/id1355777661?i=1000404914530)<br>
+[incentive auctions 2.16.18](https://podcasts.apple.com/ca/podcast/incentive-auctions-and-spectrum-thoughts/id1355777661?i=1000404914529)<br>
+[usf and rural broadband 2.16.18](https://podcasts.apple.com/ca/podcast/universal-service-and-rural-broadband/id1355777661?i=1000404914528)<br>
+[infrastructure week 2.3.18](https://podcasts.apple.com/ca/podcast/universal-service-and-rural-broadband/id1355777661?i=1000404914528)<br>
+[what is broadband 1.26.18](https://podcasts.apple.com/ca/podcast/what-is-broadband/id1355777661?i=1000404914527)<br>
 
 #### The Real View Podcast
-
+[apple podcasts](https://podcasts.apple.com/podcast/id1488972009)<br>
+[soundcloud app](https://soundcloud.com/the-real-view-from-tpi)
+[jennifer huddleston 5.8.20](https://podcasts.apple.com/us/podcast/episode-10-jennifer-huddleston-on-5g-truthers-technopanics/id1488972009?i=1000474012889)<br>
+[ashley baker 4.24.20](https://podcasts.apple.com/us/podcast/episode-9-ashley-baker-on-google-v-oracle-taylor-swifts/id1488972009?i=1000472567551)<br>
+[lindsay poss 4.10.20](https://podcasts.apple.com/us/podcast/episode-8-pyramid-schemes-multi-level-marketing-lindsay/id1488972009?i=1000471114496)<br>
+[shane tews 4.3.20](https://podcasts.apple.com/us/podcast/episode-7-shane-tews-on-apple-or-android-which-brand-wins/id1488972009?i=1000470439487)<br>
+[jane creel 3.27.20](https://podcasts.apple.com/us/podcast/episode-6-decade-in-review-with-jane-creel/id1488972009?i=1000469737192)<br>
+[katie mcauliffe 2.25.20](https://podcasts.apple.com/us/podcast/episode-5-katie-mcauliffe-on-spectrum-decisions-at/id1488972009?i=1000466679406)<br>
+[ashkhen kazaryan 2.25.20](https://podcasts.apple.com/us/podcast/episode-4-ashkhen-kazaryan-on-privacy-paradoxes-civil/id1488972009?i=1000466679405)<br>
+[streaming video and the irishman 12.19.20](https://podcasts.apple.com/us/podcast/episode-3-streaming-video-and-our-thoughts-on-the-irishman/id1488972009?i=1000460165050)<br>
+[memes and emojis 12.11.19](https://podcasts.apple.com/us/podcast/episode-2-memes-and-emojis/id1488972009?i=1000459352685)<br>
+[happy birthday internet! and kylie jenner 11.20.19](https://podcasts.apple.com/us/podcast/episode-2-memes-and-emojis/id1488972009?i=1000459352685)<br>
  
