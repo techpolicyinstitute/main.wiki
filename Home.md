@@ -80,7 +80,7 @@
 #### Restoring Internet Freedom
 [rif comment filed 4.20.20](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Wallsten-Net-Neutrality-Comments.pdf)<br>
 [economics in mozilla v. fcc 10.8.19](https://techpolicyinstitute.org/2019/10/08/economics-experts-and-federalism-in-mozilla-v-fcc/)<br>
-[amicus brief in mozilla v. fcc 10.18.19](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
+[amicus brief in mozilla v. fcc 10.18.18](https://techpolicyinstitute.org/wp-content/uploads/2018/10/Brief-of-the-Technology-Policy-Institute-as-Amicus-Curiae-in-Support-of-Respondents.pdf)
 
 #### Rural Broadband
 [rdof comment filed 4.10.2020](https://techpolicyinstitute.org/wp-content/uploads/2020/04/Rosston-Wallsten-WC-Docket-No.-19-126.pdf)<br>
