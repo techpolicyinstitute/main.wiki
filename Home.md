@@ -25,11 +25,9 @@
 
 #### Techlash
 [techlash event 10.21.19](https://techpolicyinstitute.org/events/techlash-is-it-real-and-how-to-respond/)<br>
-[view from wall street with laura martin 3.5.19](https://techpolicyinstitute.org/events/a-chat-with-laura-martin-who-wins-the-battle-for-tech-media-and-telecom/)<br>
-[view from wall street with laura martin 3.20.18](https://techpolicyinstitute.org/events/the-future-of-media-an-epic-battle/)<br>
 [fb cambridge analytica discussion 1.16.18](https://techpolicyinstitute.org/events/facebook-and-cambridge-analytica-the-regulatory-and-policy-implications/)<br>
 [social media paper by hunt alcott 1.7.18](https://techpolicyinstitute.org/events/does-social-media-make-us-better-or-worse-off-evidence-from-the-2016-and-2018-elections/)<br>
-[radical markets with glen weyl 1.16.18](https://techpolicyinstitute.org/events/tpi-book-discussion-glen-weyl-and-his-new-book-radical-markets-uprooting-capitalism-and-democracy-for-a-just-society/)<br>
+[radical markets by glen weyl 1.16.18](https://techpolicyinstitute.org/events/tpi-book-discussion-glen-weyl-and-his-new-book-radical-markets-uprooting-capitalism-and-democracy-for-a-just-society/)<br>
 
 #### Privacy Valuation
 [global privacy paper 2.5.20](https://techpolicyinstitute.org/wp-content/uploads/2020/02/Prince_Wallsten_How-Much-is-Privacy-Worth-Around-the-World-and-Across-Platforms.pdf)
@@ -95,7 +93,9 @@
 
 #### Media and Content
 [netflix and amazon content wars 4.3.19](https://techpolicyinstitute.org/2019/04/03/a-future-without-netflix-amazon/)<br>
-[streaming wars with laura martin 2.6.19](https://techpolicyinstitute.org/events/streaming-wars-who-wins/)
+[view from wall street with laura martin 3.5.19](https://techpolicyinstitute.org/events/a-chat-with-laura-martin-who-wins-the-battle-for-tech-media-and-telecom/)<br>
+[streaming wars with laura martin 2.6.19](https://techpolicyinstitute.org/events/streaming-wars-who-wins/)<br>
+[view from wall street with laura martin 3.20.18](https://techpolicyinstitute.org/events/the-future-of-media-an-epic-battle/)<br>
 
 #### 5G
 [making way for 5G milken report 2.22.19](http://www.milkenreview.org/articles/making-way-hopefully-for-5g?IssueID=31)<br>
